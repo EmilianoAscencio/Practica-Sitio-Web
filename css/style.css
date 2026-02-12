@@ -67,3 +67,22 @@ footer {
     text-align: center;
 }
 
+@media (max-width: 768px) {
+
+    main {
+        flex-direction: column;
+    }
+
+    article {
+        order: 1;
+    }
+
+    .left {
+        order: 2;
+    }
+
+    .right {
+        order: 3;
+    }
+
+}
